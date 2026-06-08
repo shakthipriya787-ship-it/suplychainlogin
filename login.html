@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <a class="home-btn home-corner" href="index.html">Back to Home</a>
+    <div class="signup-page">
+        <div class="signup-card">
+            <div class="signup-brand">
+                <span class="brand-mark">S</span>
+                <div>
+                    <h1>Supply+</h1>
+                    <p>Sign in to manage your supply chain dashboard.</p>
+                </div>
+            </div>
+
+            <h2>Welcome back</h2>
+            <p class="intro-text">Enter your credentials to continue to your account.</p>
+
+            <div class="form-grid">
+                <input type="email" id="email" placeholder="Email address" autocomplete="email">
+                <input type="password" id="password" placeholder="Password" autocomplete="current-password">
+            </div>
+                 <br>
+            <button type="button" onclick="login()">Login</button>
+
+            <p class="footer-text">
+                Don't have an account? <a href="signup.html">Create Account</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
